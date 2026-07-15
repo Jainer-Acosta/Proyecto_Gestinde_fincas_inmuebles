@@ -1,9 +1,15 @@
-Buenas profesor, la base de datos tambien la subi al repositorio, lo realice en 
-Aplicación web, usuando **Java Web (JSP/Servlets)** y **Bootstrap 5**. 
-El progrma permite gestionar edificios, unidades, inquilinos, alquileres, 
-recibos y movimientos bancarios con control de roles (ADMIN, SECRETARIO, INQUILINO).
-Los cuales cada rol tiene sus permimos, aunque el rol de admin y secretario tienen los mismos permisos,
-a diferencia del Inquilino que si ya esta mas limitado.
+Buenas profesor.
+
+También subí la base de datos al repositorio. El proyecto fue desarrollado como una **aplicación web** utilizando **Java Web (JSP/Servlets)** y **Bootstrap 5**.
+
+La aplicación está diseñada para administrar conjuntos residenciales, permitiendo la gestión de edificios, unidades, inquilinos, contratos de alquiler, recibos de pago y movimientos bancarios.
+
+Además, implementa un **sistema de control de acceso basado en roles**, con tres tipos de usuarios:
+
+* **Administrador:** acceso completo a todas las funcionalidades del sistema.
+* **Secretario:** cuenta con los mismos permisos que el administrador para gestionar la información.
+* **Inquilino:** acceso restringido únicamente a las funciones relacionadas con su información y consultas.
+
 
 ## Este es el login tanto para los admin, secretarios y inquilinos 
 
